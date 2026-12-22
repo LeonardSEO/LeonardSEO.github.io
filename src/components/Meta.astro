@@ -1,0 +1,9 @@
+---
+import type { Repo } from '../data/github';
+const { repo } = Astro.props as { repo: Repo };
+---
+<div class="meta">
+  {repo.language && <span>{repo.language}</span>}
+  {repo.stars > 1 && <span>{repo.stars} stars</span>}
+  {repo.release && <span>{repo.release.tag}</span>}
+</div>

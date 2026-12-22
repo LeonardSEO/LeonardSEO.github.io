@@ -1,0 +1,133 @@
+---
+import Base from '../layouts/Base.astro';
+import Meta from '../components/Meta.astro';
+import Heatmap from '../components/Heatmap.astro';
+import { featured, formatDate, github, languages, others, releases, stars } from '../data/github';
+import { papers } from '../data/projects';
+import { illustration } from '../data/art';
+
+const about = 'AI engineer and founder of VEPANDO. Developer tools that make coding agents prove their work, plus open source and research.';
+const colours = ['blue', 'purple', 'cyan', 'green', 'text'];
+const schema = {
+  '@context': 'https://schema.org', '@type': 'ProfilePage', '@id': 'https://leonardseo.github.io/#profile-page',
+  url: 'https://leonardseo.github.io/', name: 'Leonard van Hemert', description: about, dateCreated: '2026-08-19T11:30:51+02:00',
+  mainEntity: {
+    '@type': 'Person', '@id': 'https://leonardseo.github.io/#leonard-van-hemert', name: 'Leonard van Hemert', alternateName: 'LeonardSEO',
+    url: 'https://leonardseo.github.io/', image: 'https://leonardseo.github.io/assets/leonard-van-hemert.jpg', jobTitle: 'AI Engineer',
+    homeLocation: { '@type': 'Country', name: 'Netherlands' }, worksFor: { '@type': 'Organization', name: 'VEPANDO', url: 'https://vepando.com' },
+    sameAs: ['https://github.com/LeonardSEO', 'https://www.linkedin.com/in/leonard-van-hemert/', 'https://vepando.com'],
+    knowsAbout: ['AI agents', 'Developer tooling', 'Model Context Protocol', 'TypeScript', 'Python', 'Swift', 'Microsoft Power Platform', 'Business automation'],
+  },
+};
+---
+<Base title="Leonard van Hemert, AI engineer and founder of VEPANDO" description={about} type="profile" schema={schema}>
+  <section class="hero">
+    <div class="dots" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <h1><span>Leonard</span> <span>van Hemert</span></h1>
+        <p class="role">AI engineer and founder of VEPANDO</p>
+        <p class="lead">I build tools that make coding agents prove their work.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">See the projects</a>
+          <a class="button" href="https://github.com/LeonardSEO" rel="me">GitHub</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="stage">
+          <img src="/assets/portrait.svg" width="512" height="512" alt="" />
+          <img class="photo" src="/assets/leonard-van-hemert.jpg" width="512" height="512" alt="Leonard van Hemert" fetchpriority="high" />
+          <span class="rim" aria-hidden="true"></span>
+        </div>
+        <button class="button toggle" type="button" hidden>Show the photo</button>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section wrap" id="projects">
+    <h2>Projects</h2>
+    <p>The ones I would show you first. Each is public, so you can read the code behind it.</p>
+    <div class="bento">
+      {featured.map((p) => (
+        <article class="card" data-accent={p.accent}>
+          <div class="art"><svg viewBox="0 0 420 112" aria-hidden="true" set:html={illustration(p.repo)} /></div>
+          <div class="body">
+            <h3><a href={p.href}>{p.title}{p.external && <span class="vh"> on GitHub</span>}</a></h3>
+            <p>{p.summary}</p>
+            <Meta repo={p.live} />
+          </div>
+        </article>
+      ))}
+    </div>
+    <h3 class="more-title">Also worth a look</h3>
+    <ul class="rows">
+      {others.map((p) => <li><a href={p.href}>{p.title}</a><p class="soft">{p.summary}</p><Meta repo={p.live} /></li>)}
+    </ul>
+    <div class="actions"><a class="button" href="https://github.com/LeonardSEO?tab=repositories">All repositories on GitHub</a></div>
+  </section>
+
+  <section class="research" id="research">
+    <div class="section wrap">
+      <h2>Research</h2>
+      <p class="soft" style="margin-top:.9rem">Papers on numerical computing, encrypted inference and number theory. All are self-published and come with the code to check them.</p>
+      <ul class="papers">
+        {papers.map((p) => (
+          <li>
+            <h3>{p.title}</h3>
+            <p class="soft">{p.summary}</p>
+            <div class="links">
+              <a href={`https://doi.org/${p.doi}`}>Paper<span class="vh">: {p.title}</span></a>
+              <a href={`https://github.com/LeonardSEO/${p.repo}`}>Code and data<span class="vh"> for {p.title}</span></a>
+            </div>
+            <div class="meta"><time datetime={p.date}>{formatDate(p.date)}</time></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="activity">
+    <h2>Activity</h2>
+    <p>{github.repoCount} public repositories of my own, with {stars} stars between them. Updated daily from GitHub.</p>
+    <Heatmap />
+    <div class="split">
+      <div>
+        <h3>Main language per repository</h3>
+        <ul class="bars">
+          {languages.map(([name, n], i) => <li><span>{name}</span><span><i style={`--c:var(--${colours[i]});--w:${(n / languages[0][1]) * 100}%`}></i></span><b>{n}</b></li>)}
+        </ul>
+      </div>
+      <div>
+        <h3>Latest releases</h3>
+        <ul class="releases">
+          {releases.map((r) => <li><a href={r.release!.url}>{r.name}</a><span class="meta"><span>{r.release!.tag}</span><time datetime={r.release!.date}>{formatDate(r.release!.date)}</time></span></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap about" id="about">
+    <h2>About</h2>
+    <div class="copy">
+      <p>I’m an AI engineer in the Netherlands. I like software that can show it works, so most of my projects come with a check, a measurement or a proof.</p>
+      <p>Through <a href="https://vepando.com">VEPANDO</a> I do the same for companies.</p>
+      <dl>
+        <div><dt>AI agents and developer tools</dt><dd>Agent skills, MCP servers and model integrations that fit the way a team already works.</dd></div>
+        <div><dt>Microsoft Power Platform</dt><dd>Power Apps Code Apps, Dataverse, Power Automate and Azure.</dd></div>
+        <div><dt>Automation</dt><dd>n8n workflows, API integrations and document processing, self-hosted where that matters.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section wrap">
+      <h2>Have something to build?</h2>
+      <p class="soft" style="margin-top:.9rem">For work, get in touch through VEPANDO or LinkedIn. Found a bug? Open an issue on the project.</p>
+      <div class="actions">
+        <a class="button primary" href="https://vepando.com">Contact me through VEPANDO</a>
+        <a class="button" href="https://www.linkedin.com/in/leonard-van-hemert/" rel="me">LinkedIn</a>
+        <a class="button" href="https://github.com/LeonardSEO" rel="me">GitHub</a>
+      </div>
+    </div>
+  </section>
+</Base>

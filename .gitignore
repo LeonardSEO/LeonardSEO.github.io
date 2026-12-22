@@ -1,3 +1,4 @@
-verify-site.cjs
-site-desktop-*.png
-site-mobile-*.png
+node_modules/
+dist/
+.astro/
+.DS_Store

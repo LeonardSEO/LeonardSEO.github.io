@@ -1,0 +1,86 @@
+---
+import '@fontsource-variable/geist';
+import '@fontsource-variable/geist-mono';
+import '../styles/global.css';
+import { detailed } from '../data/github';
+
+interface Props { title: string; description: string; type?: 'profile' | 'article'; schema?: object; noindex?: boolean }
+const { title, description, type = 'article', schema, noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const image = new URL('/assets/social-card.png', Astro.site).href;
+const commands = [
+  ['Projects', '/#projects', 'Section'], ['Research', '/#research', 'Section'], ['Activity', '/#activity', 'Section'],
+  ['About', '/#about', 'Section'], ['Contact', '/#contact', 'Section'],
+  ...detailed.map((p) => [p.title, p.href, 'Project']),
+  ['GitHub', 'https://github.com/LeonardSEO', 'Link'], ['LinkedIn', 'https://www.linkedin.com/in/leonard-van-hemert/', 'Link'],
+  ['VEPANDO', 'https://vepando.com', 'Link'], ['Switch theme', '#theme', 'Action'],
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Leonard van Hemert" />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    <!-- Keep this tag: Google Search Console checks it periodically. -->
+    <meta name="google-site-verification" content="EATyXcxeDdcorD-AHpEIsOuqD5lFuuhZExaoYXvCr-0" />
+    <meta name="theme-color" content="#1a1b26" />
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content="Leonard van Hemert" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Leonard van Hemert, AI engineer and founder of VEPANDO" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="Releases and papers" href="/rss.xml" />
+    <script is:inline>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('theme') === 'light' ? 'light' : 'dark';
+      } catch {}
+    </script>
+    {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="Leonard van Hemert, home"><img src="/favicon.svg" width="36" height="36" alt="" /></a>
+        <nav aria-label="Main">
+          <a href="/#projects">Projects</a><a href="/#research">Research</a><a href="/#about">About</a><a href="/#contact">Contact</a>
+        </nav>
+        <div class="tools">
+          <button class="tool" type="button" data-palette aria-haspopup="dialog"><span class="vh">Search this site </span><span data-shortcut>Search</span></button>
+          <button class="tool" type="button" data-theme-toggle aria-label="Switch between dark and light theme">
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Leonard van Hemert, the Netherlands</p>
+        <a href="https://github.com/LeonardSEO/LeonardSEO.github.io">Source</a>
+        <a href="/rss.xml">RSS</a>
+      </div>
+    </footer>
+    <dialog class="palette" aria-label="Search this site">
+      <input type="text" role="combobox" aria-expanded="true" aria-controls="commands" aria-autocomplete="list" aria-label="Go to a page or project" placeholder="Go to a page or project" autocomplete="off" spellcheck="false" />
+      <ul id="commands" role="listbox" aria-label="Results">
+        {commands.map(([label, href, kind], i) => <li role="option" id={`cmd-${i}`} aria-selected="false" data-href={href}>{label}<span>{kind}</span></li>)}
+      </ul>
+      <p class="empty" role="status" hidden>Nothing found. Try a project name.</p>
+    </dialog>
+    <script src="../scripts/site.ts"></script>
+  </body>
+</html>

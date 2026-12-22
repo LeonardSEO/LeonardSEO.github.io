@@ -1,0 +1,2254 @@
+{
+ "pinned": [
+  {
+   "name": "liquid-glass-react",
+   "url": "https://github.com/LeonardSEO/liquid-glass-react",
+   "description": "Real Apple-style \"Liquid Glass\" edge refraction for React/Next.js using a single SVG feDisplacementMap filter | no WebGL, no canvas rendering, ~5KB",
+   "stars": 17,
+   "forks": 2,
+   "language": "TypeScript",
+   "release": {
+    "tag": "v1.3.0",
+    "date": "2026-11-13T12:24:45Z",
+    "url": "https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.3.0"
+   }
+  },
+  {
+   "name": "wearable5.0",
+   "url": "https://github.com/LeonardSEO/wearable5.0",
+   "description": "Open, tested protocol library for the WHOOP 5.0 / MG band: schema, Python and Swift decoders, and reverse-engineering findings.",
+   "stars": 8,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "ESP32-BlueJammer",
+   "url": "https://github.com/LeonardSEO/ESP32-BlueJammer",
+   "description": "Open-hardware 2.4 GHz jammer carrier for the ESP32-BlueJammer. Two nRF24L01+ sockets on separate SPI buses, ESP32-32U passthrough, OLED and controls. Fabrication-ready KiCad, Gerbers, BOM/CPL and a printable case.",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "release": {
+    "tag": "v2.7",
+    "date": "2026-12-14T12:58:25Z",
+    "url": "https://github.com/LeonardSEO/ESP32-BlueJammer/releases/tag/v2.7"
+   }
+  },
+  {
+   "name": "performance-engineering",
+   "url": "https://github.com/LeonardSEO/performance-engineering",
+   "description": "Performance engineering for Codex and Claude Code. 12 skills and advisory hooks for measuring bottlenecks and verifying speedups across web, React and React Native.",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-12-14T09:48:26Z",
+    "url": "https://github.com/LeonardSEO/performance-engineering/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "pstack-for-codex",
+   "url": "https://github.com/LeonardSEO/pstack-for-codex",
+   "description": "Engineering workflows for OpenAI Codex: agent skills for debugging, architecture, code review and verification. Adapted from pstack with daily upstream sync.",
+   "stars": 1,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": {
+    "tag": "v0.15.51",
+    "date": "2026-12-04T05:17:36Z",
+    "url": "https://github.com/LeonardSEO/pstack-for-codex/releases/tag/v0.15.51"
+   }
+  },
+  {
+   "name": "riemann-xi-zero-detection",
+   "url": "https://github.com/LeonardSEO/riemann-xi-zero-detection",
+   "description": "Exact zero-detection and compact arithmetic realization theorems for the Riemann xi function; standalone preprint and finite reproducibility materials. RH unresolved.",
+   "stars": 1,
+   "forks": 1,
+   "language": "TeX",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-11T08:43:37Z",
+    "url": "https://github.com/LeonardSEO/riemann-xi-zero-detection/releases/tag/v1.0.0"
+   }
+  }
+ ],
+ "repoCount": 56,
+ "repos": [
+  {
+   "name": "liquid-glass-react",
+   "url": "https://github.com/LeonardSEO/liquid-glass-react",
+   "description": "Real Apple-style \"Liquid Glass\" edge refraction for React/Next.js using a single SVG feDisplacementMap filter | no WebGL, no canvas rendering, ~5KB",
+   "stars": 17,
+   "forks": 2,
+   "language": "TypeScript",
+   "release": {
+    "tag": "v1.3.0",
+    "date": "2026-11-13T12:24:45Z",
+    "url": "https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.3.0"
+   }
+  },
+  {
+   "name": "wearable5.0",
+   "url": "https://github.com/LeonardSEO/wearable5.0",
+   "description": "Open, tested protocol library for the WHOOP 5.0 / MG band: schema, Python and Swift decoders, and reverse-engineering findings.",
+   "stars": 8,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "switchyard",
+   "url": "https://github.com/LeonardSEO/switchyard",
+   "description": "Subscription-aware economic model router for coding agents",
+   "stars": 6,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": {
+    "tag": "v0.4.2",
+    "date": "2026-09-21T06:04:19Z",
+    "url": "https://github.com/LeonardSEO/switchyard/releases/tag/v0.4.2"
+   }
+  },
+  {
+   "name": "geoguessr",
+   "url": "https://github.com/LeonardSEO/geoguessr",
+   "description": "Stealth Chrome extension that displays real GeoGuessr coordinates using a lightweight Leaflet map overlay",
+   "stars": 3,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": {
+    "tag": "v2.0",
+    "date": "2025-06-10T09:04:20Z",
+    "url": "https://github.com/LeonardSEO/geoguessr/releases/tag/v2.0"
+   }
+  },
+  {
+   "name": "chatgpt-watermark-remover",
+   "url": "https://github.com/LeonardSEO/chatgpt-watermark-remover",
+   "description": "Chrome extension to remove hidden characters from ChatGPT text",
+   "stars": 3,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": null
+  },
+  {
+   "name": "do-not-sabotage",
+   "url": "https://github.com/LeonardSEO/do-not-sabotage",
+   "description": "",
+   "stars": 2,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "performance-engineering",
+   "url": "https://github.com/LeonardSEO/performance-engineering",
+   "description": "Performance engineering for Codex and Claude Code. 12 skills and advisory hooks for measuring bottlenecks and verifying speedups across web, React and React Native.",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-12-14T09:48:26Z",
+    "url": "https://github.com/LeonardSEO/performance-engineering/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "wikievolve",
+   "url": "https://github.com/LeonardSEO/wikievolve",
+   "description": "Karpathy-inspired LLM wiki and Google WikiSkill implementation for grounded agent memory, persistent knowledge and evaluation-gated self-improving Agent Skills.",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": null
+  },
+  {
+   "name": "semilocal-zeta-operator-theory",
+   "url": "https://github.com/LeonardSEO/semilocal-zeta-operator-theory",
+   "description": "Fixed-parameter Galerkin, relative trace, smoothed spectral, and certified interlacing results for semilocal zeta operators",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-07-25T12:26:37Z",
+    "url": "https://github.com/LeonardSEO/semilocal-zeta-operator-theory/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "smoothed-zeta-spectral-kernels",
+   "url": "https://github.com/LeonardSEO/smoothed-zeta-spectral-kernels",
+   "description": "Standalone paper and reproducibility package for smoothed positive zeta spectral kernels and a scalar RH criterion",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-07-23T16:48:39Z",
+    "url": "https://github.com/LeonardSEO/smoothed-zeta-spectral-kernels/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "ArpSpoofer-Omega",
+   "url": "https://github.com/LeonardSEO/ArpSpoofer-Omega",
+   "description": "Production-grade ArpSpoofer 4.0 'Omega' for Arduino Nano + ENC28J60. State machine, Token bucket, RFC 5227.",
+   "stars": 2,
+   "forks": 1,
+   "language": "C++",
+   "release": {
+    "tag": "v4.0.0-omega",
+    "date": "2026-03-10T10:57:44Z",
+    "url": "https://github.com/LeonardSEO/ArpSpoofer-Omega/releases/tag/v4.0.0-omega"
+   }
+  },
+  {
+   "name": "chatgpt-gemini-like-tone",
+   "url": "https://github.com/LeonardSEO/chatgpt-gemini-like-tone",
+   "description": "Gemini-like ChatGPT tone via Custom Instructions (V1)",
+   "stars": 2,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "arrakit",
+   "url": "https://github.com/LeonardSEO/arrakit",
+   "description": "React + TypeScript starter for AI coding agents. Build isolated features with Vite, enforce architecture with ESLint and dependency checks, and verify behavior with Playwright traces, screenshots and video. Works with Codex and Claude Code.",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-21T23:12:56Z",
+    "url": "https://github.com/LeonardSEO/arrakit/releases/tag/v0.4.0"
+   }
+  },
+  {
+   "name": "AIRL",
+   "url": "https://github.com/LeonardSEO/AIRL",
+   "description": "AIRL-Open — Build freely. Train reciprocally. Sell software, use AI tools and ask trainers to share a usable model or get permission first. Public Draft 2 with a license picker, CLI and GitHub Action.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "ForgeReels",
+   "url": "https://github.com/LeonardSEO/ForgeReels",
+   "description": "One prompt in, a finished vertical reel out. A local video studio for Claude Code on macOS: script, voice (EN + NL), word-exact animation, render and QC.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "pegasus-blocklist",
+   "url": "https://github.com/LeonardSEO/pegasus-blocklist",
+   "description": "Pegasus / NSO published domain indicators with daily source monitoring, passive discovery and tested automatic PR publication",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "ux-clarity",
+   "url": "https://github.com/LeonardSEO/ux-clarity",
+   "description": "A standalone agent skill for clearer interfaces: information architecture, task priority, navigation, and usability heuristics. Install with npx skills add.",
+   "stars": 1,
+   "forks": 0,
+   "language": "HTML",
+   "release": {
+    "tag": "v1.1.0",
+    "date": "2026-12-14T14:04:27Z",
+    "url": "https://github.com/LeonardSEO/ux-clarity/releases/tag/v1.1.0"
+   }
+  },
+  {
+   "name": "exact-sparse-gram",
+   "url": "https://github.com/LeonardSEO/exact-sparse-gram",
+   "description": "Exact binary64 Gram matrices from sparse row shifts: sequential factor replacement, Lean proofs and reproducible benchmarks",
+   "stars": 1,
+   "forks": 0,
+   "language": "C",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-19T13:27:45Z",
+    "url": "https://github.com/LeonardSEO/exact-sparse-gram/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "fhe-quadratic-ckks",
+   "url": "https://github.com/LeonardSEO/fhe-quadratic-ckks",
+   "description": "Terminal-scalar-aware compilation of public quadratic scores for CKKS: paper, Lean proofs and encrypted evidence",
+   "stars": 1,
+   "forks": 0,
+   "language": "Go",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-19T12:56:49Z",
+    "url": "https://github.com/LeonardSEO/fhe-quadratic-ckks/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "adfection-blocklist",
+   "url": "https://github.com/LeonardSEO/adfection-blocklist",
+   "description": "Curated domain blocklists for published AdFection and related spyware/ad-surveillance indicators. Eight formats, source attribution, manual review and automated validation.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "odd-theta-weil-bounds",
+   "url": "https://github.com/LeonardSEO/odd-theta-weil-bounds",
+   "description": "Certified odd theta-Weil bounds, equality barriers, reproducible certificates and a pinned Lean proof project.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-13T09:16:46Z",
+    "url": "https://github.com/LeonardSEO/odd-theta-weil-bounds/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "theta-coupling-estimates",
+   "url": "https://github.com/LeonardSEO/theta-coupling-estimates",
+   "description": "Sharp fixed-frame theta coupling estimates in a signed Weil-form realization — mathematical preprint by Leonard van Hemert.",
+   "stars": 1,
+   "forks": 0,
+   "language": "TeX",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-11T13:02:22Z",
+    "url": "https://github.com/LeonardSEO/theta-coupling-estimates/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "riemann-xi-zero-detection",
+   "url": "https://github.com/LeonardSEO/riemann-xi-zero-detection",
+   "description": "Exact zero-detection and compact arithmetic realization theorems for the Riemann xi function; standalone preprint and finite reproducibility materials. RH unresolved.",
+   "stars": 1,
+   "forks": 1,
+   "language": "TeX",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-11T08:43:37Z",
+    "url": "https://github.com/LeonardSEO/riemann-xi-zero-detection/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "pstack-for-codex",
+   "url": "https://github.com/LeonardSEO/pstack-for-codex",
+   "description": "Engineering workflows for OpenAI Codex: agent skills for debugging, architecture, code review and verification. Adapted from pstack with daily upstream sync.",
+   "stars": 1,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": {
+    "tag": "v0.15.51",
+    "date": "2026-12-04T05:17:36Z",
+    "url": "https://github.com/LeonardSEO/pstack-for-codex/releases/tag/v0.15.51"
+   }
+  },
+  {
+   "name": "OpenBOLA",
+   "url": "https://github.com/LeonardSEO/OpenBOLA",
+   "description": "Authorization-first, deterministic BOLA/IDOR validation for HTTP APIs",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "retro-win-kit",
+   "url": "https://github.com/LeonardSEO/retro-win-kit",
+   "description": "Turn legally owned classic Windows games into clean, isolated Linux apps. No game files included.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Shell",
+   "release": null
+  },
+  {
+   "name": "reflected-packet-growth-criteria",
+   "url": "https://github.com/LeonardSEO/reflected-packet-growth-criteria",
+   "description": "Fixed-packet Weil-kernel zero expansions, exact growth criteria, and unconditional infinite oscillation",
+   "stars": 1,
+   "forks": 0,
+   "language": "TeX",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-07-25T12:26:34Z",
+    "url": "https://github.com/LeonardSEO/reflected-packet-growth-criteria/releases/tag/v1.0.0"
+   }
+  },
+  {
+   "name": "semilocal-reflected-packet-oscillation",
+   "url": "https://github.com/LeonardSEO/semilocal-reflected-packet-oscillation",
+   "description": "Exact zero expansion and unconditional infinite oscillation for one fixed reflected packet in the semilocal Weil form",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v1.0.1",
+    "date": "2026-07-23T14:42:38Z",
+    "url": "https://github.com/LeonardSEO/semilocal-reflected-packet-oscillation/releases/tag/v1.0.1"
+   }
+  },
+  {
+   "name": "certified-riemann-xi-positivity",
+   "url": "https://github.com/LeonardSEO/certified-riemann-xi-positivity",
+   "description": "Certified finite positivity bands for a Riemann Xi defect kernel via endpoint moment bounds.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v0.2.1",
+    "date": "2026-07-20T11:52:42Z",
+    "url": "https://github.com/LeonardSEO/certified-riemann-xi-positivity/releases/tag/v0.2.1"
+   }
+  },
+  {
+   "name": "decision-council",
+   "url": "https://github.com/LeonardSEO/decision-council",
+   "description": "Structured multi-persona AI decision council skill — one defensible recommendation from independent expert personas, adversarial review, and evidence-weighted synthesis",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "MinuteWave",
+   "url": "https://github.com/LeonardSEO/MinuteWave",
+   "description": "MinuteWave is a local-first macOS meeting copilot with transcription, diarization, summaries, and transcript chat.",
+   "stars": 1,
+   "forks": 0,
+   "language": "Swift",
+   "release": {
+    "tag": "v0.1.20",
+    "date": "2026-06-01T23:07:53Z",
+    "url": "https://github.com/LeonardSEO/MinuteWave/releases/tag/v0.1.20"
+   }
+  },
+  {
+   "name": "google-search-console-mcp",
+   "url": "https://github.com/LeonardSEO/google-search-console-mcp",
+   "description": "MCP server voor Google Search Console API integratie met n8n",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "ChatGPT_system-prompts",
+   "url": "https://github.com/LeonardSEO/ChatGPT_system-prompts",
+   "description": "Educational collection of ChatGPT and OpenAI API system prompts, prompt-engineering guides, and instruction-security examples.",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "skills",
+   "url": "https://github.com/LeonardSEO/skills",
+   "description": "My personal collection of reusable agent skills. Install with npx skills add LeonardSEO/skills --all",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": null
+  },
+  {
+   "name": "post-quantum-checkup",
+   "url": "https://github.com/LeonardSEO/post-quantum-checkup",
+   "description": "An agent skill that runs a post-quantum migration checklist on your codebase, servers, and websites. Find RSA and ECC dependencies, verify hybrid TLS, and test the fixes you request.",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "my-testers",
+   "url": "https://github.com/LeonardSEO/my-testers",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "ai-hairstyle-advisor",
+   "url": "https://github.com/LeonardSEO/ai-hairstyle-advisor",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "github-viral-launch",
+   "url": "https://github.com/LeonardSEO/github-viral-launch",
+   "description": "An agent skill that turns 16 launch checks into a stronger GitHub repo, real demos, and an organic growth plan.",
+   "stars": 0,
+   "forks": 1,
+   "language": "HTML",
+   "release": {
+    "tag": "v0.1.0",
+    "date": "2026-11-02T11:36:56Z",
+    "url": "https://github.com/LeonardSEO/github-viral-launch/releases/tag/v0.1.0"
+   }
+  },
+  {
+   "name": "doherty-threshold",
+   "url": "https://github.com/LeonardSEO/doherty-threshold",
+   "description": "Agent skill for responsive web interfaces: immediate feedback, reliable background saves, honest loading and accessible motion.",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "ambitious-math-research",
+   "url": "https://github.com/LeonardSEO/ambitious-math-research",
+   "description": "Eight agent skills for ambitious mathematical research: diverse proof search, constructive audits, confident progress, and optional Lean formalization.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2026-10-11T12:03:21Z",
+    "url": "https://github.com/LeonardSEO/ambitious-math-research/releases/tag/v0.2.0"
+   }
+  },
+  {
+   "name": "stockfly",
+   "url": "https://github.com/LeonardSEO/stockfly",
+   "description": "A local, browser-first chess engine where a simulated full fruit-fly (Drosophila) connectome chooses the moves.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Rust",
+   "release": null
+  },
+  {
+   "name": "chesslens-for-chess-com",
+   "url": "https://github.com/LeonardSEO/chesslens-for-chess-com",
+   "description": "Educational Chess.com Chrome extension with local Stockfish 18 analysis, move suggestions, and board arrows.",
+   "stars": 0,
+   "forks": 0,
+   "language": "CSS",
+   "release": {
+    "tag": "v2.1.0",
+    "date": "2026-09-21T08:53:36Z",
+    "url": "https://github.com/LeonardSEO/chesslens-for-chess-com/releases/tag/v2.1.0"
+   }
+  },
+  {
+   "name": "LeonardSEO.github.io",
+   "url": "https://github.com/LeonardSEO/LeonardSEO.github.io",
+   "description": "Personal portfolio of Leonard van Hemert — AI, Power Platform, developer tools, automation, and open-source work.",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "release": null
+  },
+  {
+   "name": "LeonardSEO",
+   "url": "https://github.com/LeonardSEO/LeonardSEO",
+   "description": "GitHub profile of Leonard van Hemert — AI, Power Platform, automation, developer tools, and open-source projects.",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": null
+  },
+  {
+   "name": "semilocal-weil-proxy-bridge",
+   "url": "https://github.com/LeonardSEO/semilocal-weil-proxy-bridge",
+   "description": "Exact bottom-cluster and Feshbach reduction for the semilocal Weil prolate-proxy bridge, with reproducible code and audits.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "release": {
+    "tag": "v0.1.0",
+    "date": "2026-07-21T15:30:34Z",
+    "url": "https://github.com/LeonardSEO/semilocal-weil-proxy-bridge/releases/tag/v0.1.0"
+   }
+  },
+  {
+   "name": "zmoptimalisatie",
+   "url": "https://github.com/LeonardSEO/zmoptimalisatie",
+   "description": "Dutch Astro website for ZMoptimalisatie with SEO services, blog content, RSS, and XML sitemaps.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Astro",
+   "release": null
+  },
+  {
+   "name": "image-edit",
+   "url": "https://github.com/LeonardSEO/image-edit",
+   "description": "AI floor visualizer that places PVC flooring samples into room photos using Next.js and OpenRouter.",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": null
+  },
+  {
+   "name": "Snake-HR2",
+   "url": "https://github.com/LeonardSEO/Snake-HR2",
+   "description": "watchOS Snake game with HealthKit heart-rate integration, power-ups, and daily challenges.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Swift",
+   "release": null
+  },
+  {
+   "name": "snake-hr",
+   "url": "https://github.com/LeonardSEO/snake-hr",
+   "description": "Snake HR watchOS app",
+   "stars": 0,
+   "forks": 0,
+   "language": "Swift",
+   "release": null
+  },
+  {
+   "name": "mailmind-outlook",
+   "url": "https://github.com/LeonardSEO/mailmind-outlook",
+   "description": "React and Office UI Fabric starter for building Microsoft 365 Outlook add-ins with Office.js.",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": null
+  },
+  {
+   "name": "SaaS",
+   "url": "https://github.com/LeonardSEO/SaaS",
+   "description": "SEO SaaS dashboard prototype built with React, Supabase, Stripe, Google APIs, and OpenAI.",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "release": null
+  },
+  {
+   "name": "prijsvergelijkerpro",
+   "url": "https://github.com/LeonardSEO/prijsvergelijkerpro",
+   "description": "Streamlit price-monitoring prototype that extracts and compares product prices across competitor URLs.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "PrijsVergelijker",
+   "url": "https://github.com/LeonardSEO/PrijsVergelijker",
+   "description": "Streamlit price-monitoring prototype that extracts and compares product prices across competitor URLs.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "release": null
+  },
+  {
+   "name": "wonderful-snow",
+   "url": "https://github.com/LeonardSEO/wonderful-snow",
+   "description": "React dashboard with practical AI workflow recommendations for team automation and content research.",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": null
+  },
+  {
+   "name": "snapchat_ads",
+   "url": "https://github.com/LeonardSEO/snapchat_ads",
+   "description": "Domain blocklist for Snapchat advertising, analytics, API, and tracking endpoints.",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "release": null
+  },
+  {
+   "name": "Data-Preparation-and-Generation-for-LLM-Training",
+   "url": "https://github.com/LeonardSEO/Data-Preparation-and-Generation-for-LLM-Training",
+   "description": "Data Preparation and Generation for LLM Training",
+   "stars": 0,
+   "forks": 0,
+   "language": "Jupyter Notebook",
+   "release": null
+  }
+ ],
+ "contributions": 1517,
+ "weeks": [
+  [
+   [
+    "2025-12-21",
+    0
+   ],
+   [
+    "2025-12-22",
+    0
+   ],
+   [
+    "2025-12-23",
+    0
+   ],
+   [
+    "2025-12-24",
+    8
+   ],
+   [
+    "2025-12-25",
+    0
+   ],
+   [
+    "2025-12-26",
+    0
+   ],
+   [
+    "2025-12-27",
+    0
+   ]
+  ],
+  [
+   [
+    "2025-12-28",
+    0
+   ],
+   [
+    "2025-12-29",
+    0
+   ],
+   [
+    "2025-12-30",
+    7
+   ],
+   [
+    "2025-12-31",
+    1
+   ],
+   [
+    "2026-01-01",
+    0
+   ],
+   [
+    "2026-01-02",
+    0
+   ],
+   [
+    "2026-01-03",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-01-04",
+    0
+   ],
+   [
+    "2026-01-05",
+    0
+   ],
+   [
+    "2026-01-06",
+    0
+   ],
+   [
+    "2026-01-07",
+    0
+   ],
+   [
+    "2026-01-08",
+    1
+   ],
+   [
+    "2026-01-09",
+    0
+   ],
+   [
+    "2026-01-10",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-01-11",
+    0
+   ],
+   [
+    "2026-01-12",
+    0
+   ],
+   [
+    "2026-01-13",
+    0
+   ],
+   [
+    "2026-01-14",
+    0
+   ],
+   [
+    "2026-01-15",
+    0
+   ],
+   [
+    "2026-01-16",
+    0
+   ],
+   [
+    "2026-01-17",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-01-18",
+    0
+   ],
+   [
+    "2026-01-19",
+    0
+   ],
+   [
+    "2026-01-20",
+    0
+   ],
+   [
+    "2026-01-21",
+    0
+   ],
+   [
+    "2026-01-22",
+    1
+   ],
+   [
+    "2026-01-23",
+    0
+   ],
+   [
+    "2026-01-24",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-01-25",
+    0
+   ],
+   [
+    "2026-01-26",
+    0
+   ],
+   [
+    "2026-01-27",
+    0
+   ],
+   [
+    "2026-01-28",
+    0
+   ],
+   [
+    "2026-01-29",
+    0
+   ],
+   [
+    "2026-01-30",
+    0
+   ],
+   [
+    "2026-01-31",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-02-01",
+    0
+   ],
+   [
+    "2026-02-02",
+    0
+   ],
+   [
+    "2026-02-03",
+    0
+   ],
+   [
+    "2026-02-04",
+    0
+   ],
+   [
+    "2026-02-05",
+    0
+   ],
+   [
+    "2026-02-06",
+    0
+   ],
+   [
+    "2026-02-07",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-02-08",
+    0
+   ],
+   [
+    "2026-02-09",
+    0
+   ],
+   [
+    "2026-02-10",
+    0
+   ],
+   [
+    "2026-02-11",
+    0
+   ],
+   [
+    "2026-02-12",
+    1
+   ],
+   [
+    "2026-02-13",
+    0
+   ],
+   [
+    "2026-02-14",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-02-15",
+    0
+   ],
+   [
+    "2026-02-16",
+    0
+   ],
+   [
+    "2026-02-17",
+    1
+   ],
+   [
+    "2026-02-18",
+    0
+   ],
+   [
+    "2026-02-19",
+    1
+   ],
+   [
+    "2026-02-20",
+    0
+   ],
+   [
+    "2026-02-21",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-02-22",
+    0
+   ],
+   [
+    "2026-02-23",
+    1
+   ],
+   [
+    "2026-02-24",
+    0
+   ],
+   [
+    "2026-02-25",
+    0
+   ],
+   [
+    "2026-02-26",
+    0
+   ],
+   [
+    "2026-02-27",
+    0
+   ],
+   [
+    "2026-02-28",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-03-01",
+    0
+   ],
+   [
+    "2026-03-02",
+    0
+   ],
+   [
+    "2026-03-03",
+    0
+   ],
+   [
+    "2026-03-04",
+    0
+   ],
+   [
+    "2026-03-05",
+    0
+   ],
+   [
+    "2026-03-06",
+    0
+   ],
+   [
+    "2026-03-07",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-03-08",
+    0
+   ],
+   [
+    "2026-03-09",
+    0
+   ],
+   [
+    "2026-03-10",
+    1
+   ],
+   [
+    "2026-03-11",
+    0
+   ],
+   [
+    "2026-03-12",
+    0
+   ],
+   [
+    "2026-03-13",
+    0
+   ],
+   [
+    "2026-03-14",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-03-15",
+    0
+   ],
+   [
+    "2026-03-16",
+    0
+   ],
+   [
+    "2026-03-17",
+    0
+   ],
+   [
+    "2026-03-18",
+    0
+   ],
+   [
+    "2026-03-19",
+    0
+   ],
+   [
+    "2026-03-20",
+    0
+   ],
+   [
+    "2026-03-21",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-03-22",
+    0
+   ],
+   [
+    "2026-03-23",
+    0
+   ],
+   [
+    "2026-03-24",
+    0
+   ],
+   [
+    "2026-03-25",
+    0
+   ],
+   [
+    "2026-03-26",
+    0
+   ],
+   [
+    "2026-03-27",
+    16
+   ],
+   [
+    "2026-03-28",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-03-29",
+    0
+   ],
+   [
+    "2026-03-30",
+    0
+   ],
+   [
+    "2026-03-31",
+    0
+   ],
+   [
+    "2026-04-01",
+    0
+   ],
+   [
+    "2026-04-02",
+    4
+   ],
+   [
+    "2026-04-03",
+    4
+   ],
+   [
+    "2026-04-04",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-04-05",
+    0
+   ],
+   [
+    "2026-04-06",
+    0
+   ],
+   [
+    "2026-04-07",
+    0
+   ],
+   [
+    "2026-04-08",
+    0
+   ],
+   [
+    "2026-04-09",
+    0
+   ],
+   [
+    "2026-04-10",
+    0
+   ],
+   [
+    "2026-04-11",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-04-12",
+    0
+   ],
+   [
+    "2026-04-13",
+    0
+   ],
+   [
+    "2026-04-14",
+    0
+   ],
+   [
+    "2026-04-15",
+    0
+   ],
+   [
+    "2026-04-16",
+    0
+   ],
+   [
+    "2026-04-17",
+    0
+   ],
+   [
+    "2026-04-18",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-04-19",
+    0
+   ],
+   [
+    "2026-04-20",
+    0
+   ],
+   [
+    "2026-04-21",
+    0
+   ],
+   [
+    "2026-04-22",
+    0
+   ],
+   [
+    "2026-04-23",
+    0
+   ],
+   [
+    "2026-04-24",
+    0
+   ],
+   [
+    "2026-04-25",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-04-26",
+    0
+   ],
+   [
+    "2026-04-27",
+    0
+   ],
+   [
+    "2026-04-28",
+    0
+   ],
+   [
+    "2026-04-29",
+    0
+   ],
+   [
+    "2026-04-30",
+    0
+   ],
+   [
+    "2026-05-01",
+    0
+   ],
+   [
+    "2026-05-02",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-05-03",
+    0
+   ],
+   [
+    "2026-05-04",
+    0
+   ],
+   [
+    "2026-05-05",
+    0
+   ],
+   [
+    "2026-05-06",
+    0
+   ],
+   [
+    "2026-05-07",
+    0
+   ],
+   [
+    "2026-05-08",
+    0
+   ],
+   [
+    "2026-05-09",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-05-10",
+    0
+   ],
+   [
+    "2026-05-11",
+    0
+   ],
+   [
+    "2026-05-12",
+    0
+   ],
+   [
+    "2026-05-13",
+    0
+   ],
+   [
+    "2026-05-14",
+    0
+   ],
+   [
+    "2026-05-15",
+    0
+   ],
+   [
+    "2026-05-16",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-05-17",
+    0
+   ],
+   [
+    "2026-05-18",
+    0
+   ],
+   [
+    "2026-05-19",
+    0
+   ],
+   [
+    "2026-05-20",
+    0
+   ],
+   [
+    "2026-05-21",
+    0
+   ],
+   [
+    "2026-05-22",
+    0
+   ],
+   [
+    "2026-05-23",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-05-24",
+    0
+   ],
+   [
+    "2026-05-25",
+    0
+   ],
+   [
+    "2026-05-26",
+    1
+   ],
+   [
+    "2026-05-27",
+    1
+   ],
+   [
+    "2026-05-28",
+    0
+   ],
+   [
+    "2026-05-29",
+    1
+   ],
+   [
+    "2026-05-30",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-05-31",
+    0
+   ],
+   [
+    "2026-06-01",
+    0
+   ],
+   [
+    "2026-06-02",
+    0
+   ],
+   [
+    "2026-06-03",
+    0
+   ],
+   [
+    "2026-06-04",
+    0
+   ],
+   [
+    "2026-06-05",
+    0
+   ],
+   [
+    "2026-06-06",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-06-07",
+    0
+   ],
+   [
+    "2026-06-08",
+    0
+   ],
+   [
+    "2026-06-09",
+    5
+   ],
+   [
+    "2026-06-10",
+    0
+   ],
+   [
+    "2026-06-11",
+    3
+   ],
+   [
+    "2026-06-12",
+    0
+   ],
+   [
+    "2026-06-13",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-06-14",
+    0
+   ],
+   [
+    "2026-06-15",
+    0
+   ],
+   [
+    "2026-06-16",
+    0
+   ],
+   [
+    "2026-06-17",
+    0
+   ],
+   [
+    "2026-06-18",
+    0
+   ],
+   [
+    "2026-06-19",
+    0
+   ],
+   [
+    "2026-06-20",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-06-21",
+    0
+   ],
+   [
+    "2026-06-22",
+    0
+   ],
+   [
+    "2026-06-23",
+    0
+   ],
+   [
+    "2026-06-24",
+    0
+   ],
+   [
+    "2026-06-25",
+    0
+   ],
+   [
+    "2026-06-26",
+    0
+   ],
+   [
+    "2026-06-27",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-06-28",
+    0
+   ],
+   [
+    "2026-06-29",
+    0
+   ],
+   [
+    "2026-06-30",
+    1
+   ],
+   [
+    "2026-07-01",
+    0
+   ],
+   [
+    "2026-07-02",
+    0
+   ],
+   [
+    "2026-07-03",
+    1
+   ],
+   [
+    "2026-07-04",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-07-05",
+    0
+   ],
+   [
+    "2026-07-06",
+    0
+   ],
+   [
+    "2026-07-07",
+    0
+   ],
+   [
+    "2026-07-08",
+    2
+   ],
+   [
+    "2026-07-09",
+    0
+   ],
+   [
+    "2026-07-10",
+    0
+   ],
+   [
+    "2026-07-11",
+    0
+   ]
+  ],
+  [
+   [
+    "2026-07-12",
+    0
+   ],
+   [
+    "2026-07-13",
+    0
+   ],
+   [
+    "2026-07-14",
+    3
+   ],
+   [
+    "2026-07-15",
+    2
+   ],
+   [
+    "2026-07-16",
+    1
+   ],
+   [
+    "2026-07-17",
+    4
+   ],
+   [
+    "2026-07-18",
+    2
+   ]
+  ],
+  [
+   [
+    "2026-07-19",
+    1
+   ],
+   [
+    "2026-07-20",
+    5
+   ],
+   [
+    "2026-07-21",
+    2
+   ],
+   [
+    "2026-07-22",
+    1
+   ],
+   [
+    "2026-07-23",
+    3
+   ],
+   [
+    "2026-07-24",
+    1
+   ],
+   [
+    "2026-07-25",
+    3
+   ]
+  ],
+  [
+   [
+    "2026-07-26",
+    1
+   ],
+   [
+    "2026-07-27",
+    1
+   ],
+   [
+    "2026-07-28",
+    1
+   ],
+   [
+    "2026-07-29",
+    1
+   ],
+   [
+    "2026-07-30",
+    1
+   ],
+   [
+    "2026-07-31",
+    1
+   ],
+   [
+    "2026-08-01",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-08-02",
+    1
+   ],
+   [
+    "2026-08-03",
+    3
+   ],
+   [
+    "2026-08-04",
+    2
+   ],
+   [
+    "2026-08-05",
+    2
+   ],
+   [
+    "2026-08-06",
+    1
+   ],
+   [
+    "2026-08-07",
+    1
+   ],
+   [
+    "2026-08-08",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-08-09",
+    1
+   ],
+   [
+    "2026-08-10",
+    1
+   ],
+   [
+    "2026-08-11",
+    1
+   ],
+   [
+    "2026-08-12",
+    1
+   ],
+   [
+    "2026-08-13",
+    1
+   ],
+   [
+    "2026-08-14",
+    1
+   ],
+   [
+    "2026-08-15",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-08-16",
+    1
+   ],
+   [
+    "2026-08-17",
+    2
+   ],
+   [
+    "2026-08-18",
+    3
+   ],
+   [
+    "2026-08-19",
+    13
+   ],
+   [
+    "2026-08-20",
+    1
+   ],
+   [
+    "2026-08-21",
+    4
+   ],
+   [
+    "2026-08-22",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-08-23",
+    1
+   ],
+   [
+    "2026-08-24",
+    192
+   ],
+   [
+    "2026-08-25",
+    2
+   ],
+   [
+    "2026-08-26",
+    1
+   ],
+   [
+    "2026-08-27",
+    1
+   ],
+   [
+    "2026-08-28",
+    1
+   ],
+   [
+    "2026-08-29",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-08-30",
+    1
+   ],
+   [
+    "2026-08-31",
+    5
+   ],
+   [
+    "2026-09-01",
+    1
+   ],
+   [
+    "2026-09-02",
+    2
+   ],
+   [
+    "2026-09-03",
+    22
+   ],
+   [
+    "2026-09-04",
+    1
+   ],
+   [
+    "2026-09-05",
+    16
+   ]
+  ],
+  [
+   [
+    "2026-09-06",
+    32
+   ],
+   [
+    "2026-09-07",
+    9
+   ],
+   [
+    "2026-09-08",
+    7
+   ],
+   [
+    "2026-09-09",
+    1
+   ],
+   [
+    "2026-09-10",
+    1
+   ],
+   [
+    "2026-09-11",
+    1
+   ],
+   [
+    "2026-09-12",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-09-13",
+    1
+   ],
+   [
+    "2026-09-14",
+    2
+   ],
+   [
+    "2026-09-15",
+    1
+   ],
+   [
+    "2026-09-16",
+    5
+   ],
+   [
+    "2026-09-17",
+    38
+   ],
+   [
+    "2026-09-18",
+    2
+   ],
+   [
+    "2026-09-19",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-09-20",
+    1
+   ],
+   [
+    "2026-09-21",
+    1
+   ],
+   [
+    "2026-09-22",
+    1
+   ],
+   [
+    "2026-09-23",
+    2
+   ],
+   [
+    "2026-09-24",
+    22
+   ],
+   [
+    "2026-09-25",
+    229
+   ],
+   [
+    "2026-09-26",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-09-27",
+    1
+   ],
+   [
+    "2026-09-28",
+    1
+   ],
+   [
+    "2026-09-29",
+    1
+   ],
+   [
+    "2026-09-30",
+    9
+   ],
+   [
+    "2026-10-01",
+    16
+   ],
+   [
+    "2026-10-02",
+    1
+   ],
+   [
+    "2026-10-03",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-10-04",
+    1
+   ],
+   [
+    "2026-10-05",
+    2
+   ],
+   [
+    "2026-10-06",
+    1
+   ],
+   [
+    "2026-10-07",
+    3
+   ],
+   [
+    "2026-10-08",
+    23
+   ],
+   [
+    "2026-10-09",
+    8
+   ],
+   [
+    "2026-10-10",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-10-11",
+    13
+   ],
+   [
+    "2026-10-12",
+    9
+   ],
+   [
+    "2026-10-13",
+    12
+   ],
+   [
+    "2026-10-14",
+    1
+   ],
+   [
+    "2026-10-15",
+    1
+   ],
+   [
+    "2026-10-16",
+    1
+   ],
+   [
+    "2026-10-17",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-10-18",
+    1
+   ],
+   [
+    "2026-10-19",
+    18
+   ],
+   [
+    "2026-10-20",
+    1
+   ],
+   [
+    "2026-10-21",
+    11
+   ],
+   [
+    "2026-10-22",
+    1
+   ],
+   [
+    "2026-10-23",
+    42
+   ],
+   [
+    "2026-10-24",
+    29
+   ]
+  ],
+  [
+   [
+    "2026-10-25",
+    1
+   ],
+   [
+    "2026-10-26",
+    29
+   ],
+   [
+    "2026-10-27",
+    1
+   ],
+   [
+    "2026-10-28",
+    17
+   ],
+   [
+    "2026-10-29",
+    29
+   ],
+   [
+    "2026-10-30",
+    5
+   ],
+   [
+    "2026-10-31",
+    7
+   ]
+  ],
+  [
+   [
+    "2026-11-01",
+    1
+   ],
+   [
+    "2026-11-02",
+    7
+   ],
+   [
+    "2026-11-03",
+    8
+   ],
+   [
+    "2026-11-04",
+    1
+   ],
+   [
+    "2026-11-05",
+    4
+   ],
+   [
+    "2026-11-06",
+    13
+   ],
+   [
+    "2026-11-07",
+    3
+   ]
+  ],
+  [
+   [
+    "2026-11-08",
+    3
+   ],
+   [
+    "2026-11-09",
+    6
+   ],
+   [
+    "2026-11-10",
+    5
+   ],
+   [
+    "2026-11-11",
+    1
+   ],
+   [
+    "2026-11-12",
+    18
+   ],
+   [
+    "2026-11-13",
+    2
+   ],
+   [
+    "2026-11-14",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-11-15",
+    18
+   ],
+   [
+    "2026-11-16",
+    19
+   ],
+   [
+    "2026-11-17",
+    31
+   ],
+   [
+    "2026-11-18",
+    27
+   ],
+   [
+    "2026-11-19",
+    3
+   ],
+   [
+    "2026-11-20",
+    6
+   ],
+   [
+    "2026-11-21",
+    6
+   ]
+  ],
+  [
+   [
+    "2026-11-22",
+    1
+   ],
+   [
+    "2026-11-23",
+    7
+   ],
+   [
+    "2026-11-24",
+    21
+   ],
+   [
+    "2026-11-25",
+    2
+   ],
+   [
+    "2026-11-26",
+    31
+   ],
+   [
+    "2026-11-27",
+    3
+   ],
+   [
+    "2026-11-28",
+    10
+   ]
+  ],
+  [
+   [
+    "2026-11-29",
+    22
+   ],
+   [
+    "2026-11-30",
+    14
+   ],
+   [
+    "2026-12-01",
+    13
+   ],
+   [
+    "2026-12-02",
+    1
+   ],
+   [
+    "2026-12-03",
+    22
+   ],
+   [
+    "2026-12-04",
+    10
+   ],
+   [
+    "2026-12-05",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-12-06",
+    1
+   ],
+   [
+    "2026-12-07",
+    9
+   ],
+   [
+    "2026-12-08",
+    1
+   ],
+   [
+    "2026-12-09",
+    2
+   ],
+   [
+    "2026-12-10",
+    12
+   ],
+   [
+    "2026-12-11",
+    0
+   ],
+   [
+    "2026-12-12",
+    11
+   ]
+  ],
+  [
+   [
+    "2026-12-13",
+    1
+   ],
+   [
+    "2026-12-14",
+    11
+   ],
+   [
+    "2026-12-15",
+    7
+   ],
+   [
+    "2026-12-16",
+    3
+   ],
+   [
+    "2026-12-17",
+    9
+   ],
+   [
+    "2026-12-18",
+    13
+   ],
+   [
+    "2026-12-19",
+    1
+   ]
+  ],
+  [
+   [
+    "2026-12-20",
+    34
+   ],
+   [
+    "2026-12-21",
+    15
+   ],
+   [
+    "2026-12-22",
+    1
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+# Leonard van Hemert
+
+> AI engineer in the Netherlands and founder of VEPANDO. Builds tools that make coding agents prove their work, plus open source apps, libraries and research.
+
+- [Portfolio](https://leonardseo.github.io/)
+- [GitHub](https://github.com/LeonardSEO)
+- [VEPANDO](https://vepando.com): AI agents, Microsoft Power Platform and automation for companies
+- [LinkedIn](https://www.linkedin.com/in/leonard-van-hemert/)
+
+## Projects
+
+- [Liquid Glass for React](https://leonardseo.github.io/projects/liquid-glass-react/)
+- [Arrakit](https://leonardseo.github.io/projects/arrakit/)
+- [Performance Engineering](https://leonardseo.github.io/projects/performance-engineering/)
+- [wearable5.0](https://leonardseo.github.io/projects/wearable5/)
+- [pstack for Codex](https://leonardseo.github.io/projects/pstack-for-codex/)
+- [Switchyard](https://leonardseo.github.io/projects/switchyard/)

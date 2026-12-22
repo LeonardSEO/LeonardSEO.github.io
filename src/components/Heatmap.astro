@@ -1,0 +1,23 @@
+---
+import { github } from '../data/github';
+const days = github.weeks.flat();
+const max = Math.max(1, ...days.map(([, n]) => n));
+const best = days.reduce((a, b) => (b[1] > a[1] ? b : a));
+const activeDays = days.filter(([, n]) => n).length;
+const months = github.weeks.flatMap((week, i) => {
+  const month = week[0][0].slice(0, 7);
+  return i > 0 && github.weeks[i - 1][0][0].slice(0, 7) !== month && i < 51 ? [{ i, label: new Date(`${month}-01T00:00:00Z`).toLocaleString('en', { month: 'short', timeZone: 'UTC' }) }] : [];
+});
+const total = github.contributions.toLocaleString('en');
+---
+<div class="heat">
+  <div class="scroll" tabindex="0" role="region" aria-label="Contribution calendar">
+    <svg viewBox={`0 0 ${github.weeks.length * 14} 114`} role="img" aria-label={`${total} contributions in the last year, on ${activeDays} days. The busiest day had ${best[1]}.`}>
+      {months.map(({ i, label }) => <text x={i * 14} y="10">{label}</text>)}
+      {github.weeks.map((week, x) => week.map(([date, n]) => (
+        <rect x={x * 14 + 1} y={new Date(`${date}T00:00:00Z`).getUTCDay() * 14 + 17} width="11" height="11" rx="2.5" data-d={date} data-n={n} fill-opacity={n ? (0.3 + 0.7 * Math.sqrt(n / max)).toFixed(2) : 1} />
+      )))}
+    </svg>
+  </div>
+  <p class="readout">{total} contributions in the last year, on {activeDays} days</p>
+</div>

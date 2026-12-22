@@ -1,0 +1,10 @@
+{
+  "name": "Leonard van Hemert",
+  "short_name": "Leonard",
+  "description": "AI engineer and founder of VEPANDO. Developer tools, open source and research.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1a1b26",
+  "theme_color": "#1a1b26",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
