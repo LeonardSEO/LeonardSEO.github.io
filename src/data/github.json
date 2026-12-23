@@ -8,15 +8,15 @@
    "forks": 2,
    "language": "TypeScript",
    "release": {
-    "tag": "v1.3.0",
-    "date": "2026-11-13T12:24:45Z",
-    "url": "https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.3.0"
+    "tag": "v1.4.0",
+    "date": "2026-12-23T00:50:45Z",
+    "url": "https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.4.0"
    }
   },
   {
    "name": "wearable5.0",
    "url": "https://github.com/LeonardSEO/wearable5.0",
-   "description": "Open, tested protocol library for the WHOOP 5.0 / MG band: schema, Python and Swift decoders, and reverse-engineering findings.",
+   "description": "Read raw WHOOP data after app sync and rebuild Recovery, Strain and Sleep scores on your own data. WHOOP 5.0 & MG Bluetooth LE decoders for Python, Swift and Kotlin.",
    "stars": 8,
    "forks": 0,
    "language": "Python",
@@ -85,15 +85,15 @@
    "forks": 2,
    "language": "TypeScript",
    "release": {
-    "tag": "v1.3.0",
-    "date": "2026-11-13T12:24:45Z",
-    "url": "https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.3.0"
+    "tag": "v1.4.0",
+    "date": "2026-12-23T00:50:45Z",
+    "url": "https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.4.0"
    }
   },
   {
    "name": "wearable5.0",
    "url": "https://github.com/LeonardSEO/wearable5.0",
-   "description": "Open, tested protocol library for the WHOOP 5.0 / MG band: schema, Python and Swift decoders, and reverse-engineering findings.",
+   "description": "Read raw WHOOP data after app sync and rebuild Recovery, Strain and Sleep scores on your own data. WHOOP 5.0 & MG Bluetooth LE decoders for Python, Swift and Kotlin.",
    "stars": 8,
    "forks": 0,
    "language": "Python",
@@ -133,6 +133,19 @@
    "forks": 0,
    "language": "TypeScript",
    "release": null
+  },
+  {
+   "name": "arrakit",
+   "url": "https://github.com/LeonardSEO/arrakit",
+   "description": "React + TypeScript starter for AI coding agents. Build isolated features with Vite, enforce architecture with ESLint and dependency checks, and verify behavior with Playwright traces, screenshots and video. Works with Codex and Claude Code.",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-21T23:12:56Z",
+    "url": "https://github.com/LeonardSEO/arrakit/releases/tag/v0.4.0"
+   }
   },
   {
    "name": "do-not-sabotage",
@@ -212,19 +225,6 @@
    "forks": 0,
    "language": null,
    "release": null
-  },
-  {
-   "name": "arrakit",
-   "url": "https://github.com/LeonardSEO/arrakit",
-   "description": "React + TypeScript starter for AI coding agents. Build isolated features with Vite, enforce architecture with ESLint and dependency checks, and verify behavior with Playwright traces, screenshots and video. Works with Codex and Claude Code.",
-   "stars": 1,
-   "forks": 0,
-   "language": "JavaScript",
-   "release": {
-    "tag": "v0.4.0",
-    "date": "2026-12-21T23:12:56Z",
-    "url": "https://github.com/LeonardSEO/arrakit/releases/tag/v0.4.0"
-   }
   },
   {
    "name": "AIRL",
@@ -549,7 +549,7 @@
    "description": "Personal portfolio of Leonard van Hemert — AI, Power Platform, developer tools, automation, and open-source work.",
    "stars": 0,
    "forks": 0,
-   "language": "HTML",
+   "language": "TypeScript",
    "release": null
   },
   {
@@ -674,7 +674,7 @@
    "release": null
   }
  ],
- "contributions": 1517,
+ "contributions": 1531,
  "weeks": [
   [
    [
@@ -2247,7 +2247,11 @@
    ],
    [
     "2026-12-22",
-    1
+    10
+   ],
+   [
+    "2026-12-23",
+    5
    ]
   ]
  ]
