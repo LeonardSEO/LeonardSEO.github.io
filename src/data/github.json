@@ -4,7 +4,7 @@
    "name": "liquid-glass-react",
    "url": "https://github.com/LeonardSEO/liquid-glass-react",
    "description": "Real Apple-style \"Liquid Glass\" edge refraction for React/Next.js using a single SVG feDisplacementMap filter | no WebGL, no canvas rendering, ~5KB",
-   "stars": 17,
+   "stars": 18,
    "forks": 2,
    "language": "TypeScript",
    "release": {
@@ -81,7 +81,7 @@
    "name": "liquid-glass-react",
    "url": "https://github.com/LeonardSEO/liquid-glass-react",
    "description": "Real Apple-style \"Liquid Glass\" edge refraction for React/Next.js using a single SVG feDisplacementMap filter | no WebGL, no canvas rendering, ~5KB",
-   "stars": 17,
+   "stars": 18,
    "forks": 2,
    "language": "TypeScript",
    "release": {
@@ -674,7 +674,7 @@
    "release": null
   }
  ],
- "contributions": 1531,
+ "contributions": 1539,
  "weeks": [
   [
    [
@@ -2251,7 +2251,11 @@
    ],
    [
     "2026-12-23",
-    5
+    6
+   ],
+   [
+    "2026-12-24",
+    7
    ]
   ]
  ]
