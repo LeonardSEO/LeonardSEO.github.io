@@ -27,7 +27,7 @@
    "url": "https://github.com/LeonardSEO/ESP32-BlueJammer",
    "description": "Open-hardware 2.4 GHz jammer carrier for the ESP32-BlueJammer. Two nRF24L01+ sockets on separate SPI buses, ESP32-32U passthrough, OLED and controls. Fabrication-ready KiCad, Gerbers, BOM/CPL and a printable case.",
    "stars": 0,
-   "forks": 0,
+   "forks": 1,
    "language": "HTML",
    "release": {
     "tag": "v2.7",
@@ -674,7 +674,7 @@
    "release": null
   }
  ],
- "contributions": 1539,
+ "contributions": 1552,
  "weeks": [
   [
    [
@@ -2255,7 +2255,11 @@
    ],
    [
     "2026-12-24",
-    7
+    18
+   ],
+   [
+    "2026-12-25",
+    2
    ]
   ]
  ]
