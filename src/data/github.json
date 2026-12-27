@@ -17,7 +17,7 @@
    "name": "wearable5.0",
    "url": "https://github.com/LeonardSEO/wearable5.0",
    "description": "Read raw WHOOP data after app sync and rebuild Recovery, Strain and Sleep scores on your own data. WHOOP 5.0 & MG Bluetooth LE decoders for Python, Swift and Kotlin.",
-   "stars": 8,
+   "stars": 9,
    "forks": 0,
    "language": "Python",
    "release": null
@@ -94,7 +94,7 @@
    "name": "wearable5.0",
    "url": "https://github.com/LeonardSEO/wearable5.0",
    "description": "Read raw WHOOP data after app sync and rebuild Recovery, Strain and Sleep scores on your own data. WHOOP 5.0 & MG Bluetooth LE decoders for Python, Swift and Kotlin.",
-   "stars": 8,
+   "stars": 9,
    "forks": 0,
    "language": "Python",
    "release": null
@@ -107,9 +107,9 @@
    "forks": 0,
    "language": "TypeScript",
    "release": {
-    "tag": "v0.4.2",
-    "date": "2026-09-21T06:04:19Z",
-    "url": "https://github.com/LeonardSEO/switchyard/releases/tag/v0.4.2"
+    "tag": "v0.4.3",
+    "date": "2026-12-26T20:24:00Z",
+    "url": "https://github.com/LeonardSEO/switchyard/releases/tag/v0.4.3"
    }
   },
   {
@@ -494,9 +494,9 @@
    "forks": 1,
    "language": "HTML",
    "release": {
-    "tag": "v0.1.0",
-    "date": "2026-11-02T11:36:56Z",
-    "url": "https://github.com/LeonardSEO/github-viral-launch/releases/tag/v0.1.0"
+    "tag": "v0.2.0",
+    "date": "2026-12-26T19:44:10Z",
+    "url": "https://github.com/LeonardSEO/github-viral-launch/releases/tag/v0.2.0"
    }
   },
   {
@@ -674,38 +674,8 @@
    "release": null
   }
  ],
- "contributions": 1556,
+ "contributions": 1580,
  "weeks": [
-  [
-   [
-    "2025-12-21",
-    0
-   ],
-   [
-    "2025-12-22",
-    0
-   ],
-   [
-    "2025-12-23",
-    0
-   ],
-   [
-    "2025-12-24",
-    8
-   ],
-   [
-    "2025-12-25",
-    0
-   ],
-   [
-    "2025-12-26",
-    0
-   ],
-   [
-    "2025-12-27",
-    0
-   ]
-  ],
   [
    [
     "2025-12-28",
@@ -2263,7 +2233,13 @@
    ],
    [
     "2026-12-26",
-    1
+    19
+   ]
+  ],
+  [
+   [
+    "2026-12-27",
+    6
    ]
   ]
  ]
