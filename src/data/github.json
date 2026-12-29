@@ -4,7 +4,7 @@
    "name": "liquid-glass-react",
    "url": "https://github.com/LeonardSEO/liquid-glass-react",
    "description": "Real Apple-style \"Liquid Glass\" edge refraction for React/Next.js using a single SVG feDisplacementMap filter | no WebGL, no canvas rendering, ~5KB",
-   "stars": 18,
+   "stars": 19,
    "forks": 2,
    "language": "TypeScript",
    "release": {
@@ -75,13 +75,13 @@
    }
   }
  ],
- "repoCount": 56,
+ "repoCount": 57,
  "repos": [
   {
    "name": "liquid-glass-react",
    "url": "https://github.com/LeonardSEO/liquid-glass-react",
    "description": "Real Apple-style \"Liquid Glass\" edge refraction for React/Next.js using a single SVG feDisplacementMap filter | no WebGL, no canvas rendering, ~5KB",
-   "stars": 18,
+   "stars": 19,
    "forks": 2,
    "language": "TypeScript",
    "release": {
@@ -225,6 +225,19 @@
    "forks": 0,
    "language": null,
    "release": null
+  },
+  {
+   "name": "homies",
+   "url": "https://github.com/LeonardSEO/homies",
+   "description": "Stay logged in to all your clients' CLI accounts at once. Firefox containers for your terminal.",
+   "stars": 1,
+   "forks": 1,
+   "language": "Go",
+   "release": {
+    "tag": "v0.1.1",
+    "date": "2026-12-29T07:24:48Z",
+    "url": "https://github.com/LeonardSEO/homies/releases/tag/v0.1.1"
+   }
   },
   {
    "name": "AIRL",
@@ -674,7 +687,7 @@
    "release": null
   }
  ],
- "contributions": 1623,
+ "contributions": 1681,
  "weeks": [
   [
    [
@@ -2243,7 +2256,11 @@
    ],
    [
     "2026-12-28",
-    40
+    91
+   ],
+   [
+    "2026-12-29",
+    7
    ]
   ]
  ]
