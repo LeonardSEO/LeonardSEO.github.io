@@ -75,7 +75,7 @@
    }
   }
  ],
- "repoCount": 57,
+ "repoCount": 58,
  "repos": [
   {
    "name": "liquid-glass-react",
@@ -464,6 +464,19 @@
    "release": null
   },
   {
+   "name": "openbluescout",
+   "url": "https://github.com/LeonardSEO/openbluescout",
+   "description": "Know when an emergency vehicle is near: an open source C2000/TETRA detector for your car",
+   "stars": 0,
+   "forks": 1,
+   "language": "C",
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2027-01-02T11:51:58Z",
+    "url": "https://github.com/LeonardSEO/openbluescout/releases/tag/v0.2.0"
+   }
+  },
+  {
    "name": "skills",
    "url": "https://github.com/LeonardSEO/skills",
    "description": "My personal collection of reusable agent skills. Install with npx skills add LeonardSEO/skills --all",
@@ -687,7 +700,7 @@
    "release": null
   }
  ],
- "contributions": 1684,
+ "contributions": 1699,
  "weeks": [
   [
    [
@@ -2272,7 +2285,11 @@
    ],
    [
     "2027-01-01",
-    1
+    10
+   ],
+   [
+    "2027-01-02",
+    6
    ]
   ]
  ]
